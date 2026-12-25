@@ -1,0 +1,2684 @@
+{
+  "landmarks": {
+    "chihuahua-acueducto-chihuahua": {
+      "id": "chihuahua-acueducto-chihuahua",
+      "name": "Acueducto Colonial de Chihuahua",
+      "city": "chihuahua-city",
+      "slug": "acueducto-chihuahua",
+      "longitude": -106.1038,
+      "latitude": 28.6258,
+      "rotation": 18,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": false,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/acueducto-chihuahua.glb",
+      "modelVersion": "5e73bb1c0570b010",
+      "attribution": null,
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "Odisea",
+          "name": "Acueducto Colonial de Chihuahua",
+          "description": "Model envelope at atlas anchor"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.104123287,
+                28.625871423
+              ],
+              [
+                -106.103490628,
+                28.625690986
+              ],
+              [
+                -106.103476713,
+                28.625728577
+              ],
+              [
+                -106.104109372,
+                28.625909014
+              ],
+              [
+                -106.104123287,
+                28.625871423
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-angel-de-la-libertad": {
+      "id": "chihuahua-angel-de-la-libertad",
+      "name": "Ángel de la Libertad",
+      "city": "chihuahua-city",
+      "slug": "angel-de-la-libertad",
+      "longitude": -106.0725234,
+      "latitude": 28.6400125,
+      "rotation": 43.6,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/angel-de-la-libertad.glb",
+      "modelVersion": "507f4c6aa90115b0",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700976263",
+          "name": "Ángel de la Libertad"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0726536,
+                28.6400396
+              ],
+              [
+                -106.0726443,
+                28.6399611
+              ],
+              [
+                -106.0725512,
+                28.6398949
+              ],
+              [
+                -106.0724656,
+                28.6398976
+              ],
+              [
+                -106.0723932,
+                28.6399814
+              ],
+              [
+                -106.0724025,
+                28.6400571
+              ],
+              [
+                -106.0724934,
+                28.6401301
+              ],
+              [
+                -106.0725873,
+                28.6401126
+              ],
+              [
+                -106.0726536,
+                28.6400396
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-bbva-independencia": {
+      "id": "chihuahua-bbva-independencia",
+      "name": "BBVA Independencia",
+      "city": "chihuahua-city",
+      "slug": "bbva-independencia",
+      "longitude": -106.0753161,
+      "latitude": 28.6360548,
+      "rotation": 129.5,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/bbva-independencia.glb",
+      "modelVersion": "6a34d19554cd6186",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990472",
+          "name": "BBVA Independencia"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0755336,
+                28.6360441
+              ],
+              [
+                -106.0753405,
+                28.6362564
+              ],
+              [
+                -106.0750986,
+                28.6360727
+              ],
+              [
+                -106.0753039,
+                28.6358532
+              ],
+              [
+                -106.0755336,
+                28.6360441
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-casa-chihuahua": {
+      "id": "chihuahua-casa-chihuahua",
+      "name": "Casa Chihuahua",
+      "city": "chihuahua-city",
+      "slug": "casa-chihuahua",
+      "longitude": -106.0739876,
+      "latitude": 28.6396146,
+      "rotation": 316.8,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/casa-chihuahua.glb",
+      "modelVersion": "ff6f2c2ac380321e",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/1489528603",
+          "name": "Casa Chihuahua"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0744055,
+                28.6395456
+              ],
+              [
+                -106.0740364,
+                28.6392424
+              ],
+              [
+                -106.0735697,
+                28.6396294
+              ],
+              [
+                -106.0739509,
+                28.6399869
+              ],
+              [
+                -106.0744055,
+                28.6395456
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-casa-juarez": {
+      "id": "chihuahua-casa-juarez",
+      "name": "Casa Juárez",
+      "city": "chihuahua-city",
+      "slug": "casa-juarez",
+      "longitude": -106.0756393,
+      "latitude": 28.6386681,
+      "rotation": 42.1,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/casa-juarez.glb",
+      "modelVersion": "f600f68ce7dccc7f",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139850759",
+          "name": "Casa Juárez"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0758474,
+                28.6386318
+              ],
+              [
+                -106.0756501,
+                28.6384743
+              ],
+              [
+                -106.0754312,
+                28.638691
+              ],
+              [
+                -106.0756246,
+                28.6388619
+              ],
+              [
+                -106.0757875,
+                28.638786
+              ],
+              [
+                -106.0757455,
+                28.6387413
+              ],
+              [
+                -106.0758474,
+                28.6386318
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-casa-sebastian": {
+      "id": "chihuahua-casa-sebastian",
+      "name": "Casa Siglo XIX (Museo Sebastián)",
+      "city": "chihuahua-city",
+      "slug": "casa-sebastian",
+      "longitude": -106.0790865,
+      "latitude": 28.6358619,
+      "rotation": -43.1,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/casa-sebastian.glb",
+      "modelVersion": "f73dcc64cdd229bd",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139850758",
+          "name": "Casa Siglo XIX (Museo Sebastián)"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0793245,
+                28.6360015
+              ],
+              [
+                -106.0791311,
+                28.6356083
+              ],
+              [
+                -106.0788485,
+                28.6358407
+              ],
+              [
+                -106.0791387,
+                28.6361155
+              ],
+              [
+                -106.0793245,
+                28.6360015
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-edificio-del-real": {
+      "id": "chihuahua-edificio-del-real",
+      "name": "Edificio del Real",
+      "city": "chihuahua-city",
+      "slug": "edificio-del-real",
+      "longitude": -106.07596555,
+      "latitude": 28.6365261,
+      "rotation": 132.9,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/edificio-del-real.glb",
+      "modelVersion": "1f3ff2494c493c60",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990441",
+          "name": "Edificio del Real"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0760154,
+                28.6363905
+              ],
+              [
+                -106.0758151,
+                28.6365796
+              ],
+              [
+                -106.0759157,
+                28.6366617
+              ],
+              [
+                -106.076116,
+                28.6364725
+              ],
+              [
+                -106.0760154,
+                28.6363905
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-edificio-heroes-reforma": {
+      "id": "chihuahua-edificio-heroes-reforma",
+      "name": "Edificio Héroes de Reforma",
+      "city": "chihuahua-city",
+      "slug": "edificio-heroes-reforma",
+      "longitude": -106.0722636,
+      "latitude": 28.6391191,
+      "rotation": 45.27,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/edificio-heroes-reforma.glb",
+      "modelVersion": "a5c3111707258d0d",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/347308790",
+          "name": "Edificio Héroes de Reforma"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0722636,
+                28.6394453
+              ],
+              [
+                -106.0726393,
+                28.6391122
+              ],
+              [
+                -106.0722794,
+                28.6387929
+              ],
+              [
+                -106.0718879,
+                28.6391434
+              ],
+              [
+                -106.0722636,
+                28.6394453
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-edificio-heroes-revolucion": {
+      "id": "chihuahua-edificio-heroes-revolucion",
+      "name": "Edificio Héroes de la Revolución",
+      "city": "chihuahua-city",
+      "slug": "edificio-heroes-revolucion",
+      "longitude": -106.0714706,
+      "latitude": 28.6385291,
+      "rotation": 47.63,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/edificio-heroes-revolucion.glb",
+      "modelVersion": "8416ac67d3d465a5",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/347308791",
+          "name": "Edificio Héroes de la Revolución"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0715439,
+                28.6382376
+              ],
+              [
+                -106.071856,
+                28.6384875
+              ],
+              [
+                -106.0712869,
+                28.6388206
+              ],
+              [
+                -106.0710852,
+                28.6385812
+              ],
+              [
+                -106.0715439,
+                28.6382376
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-el-palomar": {
+      "id": "chihuahua-el-palomar",
+      "name": "El Palomar (Las Tres Palomas)",
+      "city": "chihuahua-city",
+      "slug": "el-palomar",
+      "longitude": -106.0827,
+      "latitude": 28.6416,
+      "rotation": 25,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": false,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/el-palomar.glb",
+      "modelVersion": "28c8243d295b966e",
+      "attribution": null,
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "Odisea",
+          "name": "El Palomar (Las Tres Palomas)",
+          "description": "Model envelope at atlas anchor"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.08258868,
+                28.641554443
+              ],
+              [
+                -106.082582857,
+                28.641567585
+              ],
+              [
+                -106.082579038,
+                28.641581281
+              ],
+              [
+                -106.082577289,
+                28.641595298
+              ],
+              [
+                -106.08257764,
+                28.641609395
+              ],
+              [
+                -106.082580084,
+                28.641623332
+              ],
+              [
+                -106.08258458,
+                28.641636869
+              ],
+              [
+                -106.082591051,
+                28.641649776
+              ],
+              [
+                -106.082599386,
+                28.64166183
+              ],
+              [
+                -106.082609442,
+                28.641672827
+              ],
+              [
+                -106.082621048,
+                28.641682578
+              ],
+              [
+                -106.082634005,
+                28.641690916
+              ],
+              [
+                -106.082648091,
+                28.641697698
+              ],
+              [
+                -106.082663065,
+                28.641702809
+              ],
+              [
+                -106.082678671,
+                28.64170616
+              ],
+              [
+                -106.082694642,
+                28.641707695
+              ],
+              [
+                -106.082710705,
+                28.641707388
+              ],
+              [
+                -106.082726585,
+                28.641705243
+              ],
+              [
+                -106.08274201,
+                28.641701297
+              ],
+              [
+                -106.082756715,
+                28.641695618
+              ],
+              [
+                -106.082770451,
+                28.641688303
+              ],
+              [
+                -106.082782981,
+                28.641679477
+              ],
+              [
+                -106.082794091,
+                28.641669291
+              ],
+              [
+                -106.082803592,
+                28.64165792
+              ],
+              [
+                -106.08281132,
+                28.641645557
+              ],
+              [
+                -106.082817143,
+                28.641632415
+              ],
+              [
+                -106.082820962,
+                28.641618719
+              ],
+              [
+                -106.082822711,
+                28.641604702
+              ],
+              [
+                -106.08282236,
+                28.641590605
+              ],
+              [
+                -106.082819916,
+                28.641576668
+              ],
+              [
+                -106.08281542,
+                28.641563131
+              ],
+              [
+                -106.082808949,
+                28.641550224
+              ],
+              [
+                -106.082800614,
+                28.64153817
+              ],
+              [
+                -106.082790558,
+                28.641527173
+              ],
+              [
+                -106.082778952,
+                28.641517422
+              ],
+              [
+                -106.082765995,
+                28.641509084
+              ],
+              [
+                -106.082751909,
+                28.641502302
+              ],
+              [
+                -106.082736935,
+                28.641497191
+              ],
+              [
+                -106.082721329,
+                28.64149384
+              ],
+              [
+                -106.082705358,
+                28.641492305
+              ],
+              [
+                -106.082689295,
+                28.641492612
+              ],
+              [
+                -106.082673415,
+                28.641494757
+              ],
+              [
+                -106.08265799,
+                28.641498703
+              ],
+              [
+                -106.082643285,
+                28.641504382
+              ],
+              [
+                -106.082629549,
+                28.641511697
+              ],
+              [
+                -106.082617019,
+                28.641520523
+              ],
+              [
+                -106.082605909,
+                28.641530709
+              ],
+              [
+                -106.082596408,
+                28.64154208
+              ],
+              [
+                -106.08258868,
+                28.641554443
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-gimnasio-manuel-bernardo-aguirre": {
+      "id": "chihuahua-gimnasio-manuel-bernardo-aguirre",
+      "name": "Gimnasio Manuel Bernardo Aguirre",
+      "city": "chihuahua-city",
+      "slug": "gimnasio-manuel-bernardo-aguirre",
+      "longitude": -106.08602705,
+      "latitude": 28.65378055,
+      "rotation": 45,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/gimnasio-manuel-bernardo-aguirre.glb",
+      "modelVersion": "91b69a32e9833ce5",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/260138581",
+          "name": "Gimnasio Manuel Bernardo Aguirre"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0860381,
+                28.6541996
+              ],
+              [
+                -106.0861473,
+                28.6542121
+              ],
+              [
+                -106.0862323,
+                28.6542058
+              ],
+              [
+                -106.0863493,
+                28.6541626
+              ],
+              [
+                -106.0864107,
+                28.6541157
+              ],
+              [
+                -106.0864654,
+                28.6540486
+              ],
+              [
+                -106.0864935,
+                28.6539789
+              ],
+              [
+                -106.0865091,
+                28.6539067
+              ],
+              [
+                -106.0865034,
+                28.6538344
+              ],
+              [
+                -106.086489,
+                28.6537546
+              ],
+              [
+                -106.086452,
+                28.6536625
+              ],
+              [
+                -106.086401,
+                28.653586
+              ],
+              [
+                -106.0863377,
+                28.6535166
+              ],
+              [
+                -106.0862543,
+                28.6534529
+              ],
+              [
+                -106.086157,
+                28.6534008
+              ],
+              [
+                -106.0860343,
+                28.6533663
+              ],
+              [
+                -106.0859171,
+                28.653349
+              ],
+              [
+                -106.0858107,
+                28.6533504
+              ],
+              [
+                -106.0856859,
+                28.6534024
+              ],
+              [
+                -106.0856102,
+                28.6534717
+              ],
+              [
+                -106.0855659,
+                28.6535576
+              ],
+              [
+                -106.085545,
+                28.6536584
+              ],
+              [
+                -106.0855479,
+                28.6537379
+              ],
+              [
+                -106.0855742,
+                28.653829
+              ],
+              [
+                -106.0856245,
+                28.6539233
+              ],
+              [
+                -106.0857091,
+                28.6540188
+              ],
+              [
+                -106.0858227,
+                28.6541095
+              ],
+              [
+                -106.0859252,
+                28.6541658
+              ],
+              [
+                -106.0860381,
+                28.6541996
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-hotel-palacio-del-sol": {
+      "id": "chihuahua-hotel-palacio-del-sol",
+      "name": "Hotel Palacio del Sol",
+      "city": "chihuahua-city",
+      "slug": "hotel-palacio-del-sol",
+      "longitude": -106.07811635,
+      "latitude": 28.63839755,
+      "rotation": 47.04,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/hotel-palacio-del-sol.glb",
+      "modelVersion": "326373d7e575bb00",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/1507524594",
+          "name": "Hotel Palacio del Sol"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0779057,
+                28.638264
+              ],
+              [
+                -106.0780981,
+                28.6386262
+              ],
+              [
+                -106.0781395,
+                28.6386198
+              ],
+              [
+                -106.078327,
+                28.6384627
+              ],
+              [
+                -106.0780153,
+                28.6381689
+              ],
+              [
+                -106.0779057,
+                28.638264
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-libertad-b-hermanos": {
+      "id": "chihuahua-libertad-b-hermanos",
+      "name": "B Hermanos · Libertad",
+      "city": "chihuahua-city",
+      "slug": "libertad-b-hermanos",
+      "longitude": -106.0759328,
+      "latitude": 28.6371838,
+      "rotation": 134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/libertad-b-hermanos.glb",
+      "modelVersion": "556b664b5c9a7053",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990469",
+          "name": "B Hermanos · Libertad"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0760639,
+                28.6373891
+              ],
+              [
+                -106.0761657,
+                28.6372969
+              ],
+              [
+                -106.0757871,
+                28.6369785
+              ],
+              [
+                -106.0756999,
+                28.6370494
+              ],
+              [
+                -106.0760639,
+                28.6373891
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-libertad-eleczion": {
+      "id": "chihuahua-libertad-eleczion",
+      "name": "Eleczion · Libertad",
+      "city": "chihuahua-city",
+      "slug": "libertad-eleczion",
+      "longitude": -106.0761082,
+      "latitude": 28.6370142,
+      "rotation": 134.7,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/libertad-eleczion.glb",
+      "modelVersion": "18786fcf59db0adc",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990471",
+          "name": "Eleczion · Libertad"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0758849,
+                28.6368747
+              ],
+              [
+                -106.0759471,
+                28.6368196
+              ],
+              [
+                -106.0763315,
+                28.6371537
+              ],
+              [
+                -106.0762693,
+                28.6372088
+              ],
+              [
+                -106.0758849,
+                28.6368747
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-libertad-garcia": {
+      "id": "chihuahua-libertad-garcia",
+      "name": "García · Libertad",
+      "city": "chihuahua-city",
+      "slug": "libertad-garcia",
+      "longitude": -106.0760282,
+      "latitude": 28.6370858,
+      "rotation": 134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/libertad-garcia.glb",
+      "modelVersion": "fe24d7df4fa6b52d",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990470",
+          "name": "García · Libertad"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0761657,
+                28.6372969
+              ],
+              [
+                -106.0762693,
+                28.6372088
+              ],
+              [
+                -106.0758849,
+                28.6368747
+              ],
+              [
+                -106.0757871,
+                28.6369785
+              ],
+              [
+                -106.0761657,
+                28.6372969
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-libertad-woolworth": {
+      "id": "chihuahua-libertad-woolworth",
+      "name": "Woolworth · Libertad",
+      "city": "chihuahua-city",
+      "slug": "libertad-woolworth",
+      "longitude": -106.07578645,
+      "latitude": 28.63729215,
+      "rotation": 134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/libertad-woolworth.glb",
+      "modelVersion": "aa5e5f498d69a83b",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990468",
+          "name": "Woolworth · Libertad"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0758891,
+                28.6375349
+              ],
+              [
+                -106.0760639,
+                28.6373891
+              ],
+              [
+                -106.0756999,
+                28.6370494
+              ],
+              [
+                -106.075509,
+                28.6372439
+              ],
+              [
+                -106.0758891,
+                28.6375349
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-museo-casa-redonda": {
+      "id": "chihuahua-museo-casa-redonda",
+      "name": "Museo Casa Redonda",
+      "city": "chihuahua-city",
+      "slug": "museo-casa-redonda",
+      "longitude": -106.07296085,
+      "latitude": 28.65266575,
+      "rotation": 144.85,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/museo-casa-redonda.glb",
+      "modelVersion": "ec9edaea31259d05",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/688027992",
+          "name": "Museo Casa Redonda"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0728423,
+                28.652894
+              ],
+              [
+                -106.0726087,
+                28.6528257
+              ],
+              [
+                -106.0726441,
+                28.6527046
+              ],
+              [
+                -106.0727042,
+                28.6526238
+              ],
+              [
+                -106.0727679,
+                28.6525648
+              ],
+              [
+                -106.0728564,
+                28.6525151
+              ],
+              [
+                -106.0729555,
+                28.6524716
+              ],
+              [
+                -106.0730723,
+                28.6524375
+              ],
+              [
+                -106.073175,
+                28.6524406
+              ],
+              [
+                -106.073313,
+                28.652453
+              ],
+              [
+                -106.0732528,
+                28.6526766
+              ],
+              [
+                -106.0731502,
+                28.6526673
+              ],
+              [
+                -106.0730511,
+                28.6526766
+              ],
+              [
+                -106.0729838,
+                28.6527046
+              ],
+              [
+                -106.0729166,
+                28.6527449
+              ],
+              [
+                -106.072867,
+                28.652807
+              ],
+              [
+                -106.0728458,
+                28.6528567
+              ],
+              [
+                -106.0728423,
+                28.652894
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-museo-semilla": {
+      "id": "chihuahua-museo-semilla",
+      "name": "Museo Semilla",
+      "city": "chihuahua-city",
+      "slug": "museo-semilla",
+      "longitude": -106.0842715,
+      "latitude": 28.6370882,
+      "rotation": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/museo-semilla.glb",
+      "modelVersion": "e5f4b4d10ee5e20b",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/507433071",
+          "name": "Museo Semilla"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0843332,
+                28.6364187
+              ],
+              [
+                -106.0838947,
+                28.6366272
+              ],
+              [
+                -106.0839632,
+                28.6367555
+              ],
+              [
+                -106.0839815,
+                28.6368477
+              ],
+              [
+                -106.0839495,
+                28.6368657
+              ],
+              [
+                -106.0839107,
+                28.6369058
+              ],
+              [
+                -106.0838878,
+                28.6369519
+              ],
+              [
+                -106.0838878,
+                28.63701
+              ],
+              [
+                -106.0839038,
+                28.6370621
+              ],
+              [
+                -106.0839335,
+                28.6371082
+              ],
+              [
+                -106.0839815,
+                28.6371423
+              ],
+              [
+                -106.0840363,
+                28.6371624
+              ],
+              [
+                -106.0840386,
+                28.6372566
+              ],
+              [
+                -106.0840294,
+                28.6373387
+              ],
+              [
+                -106.0840089,
+                28.6374189
+              ],
+              [
+                -106.0839586,
+                28.6375512
+              ],
+              [
+                -106.0843903,
+                28.6377577
+              ],
+              [
+                -106.0844314,
+                28.6376775
+              ],
+              [
+                -106.0844611,
+                28.6375733
+              ],
+              [
+                -106.0844862,
+                28.6374831
+              ],
+              [
+                -106.0845045,
+                28.6373528
+              ],
+              [
+                -106.0845159,
+                28.6372425
+              ],
+              [
+                -106.0845707,
+                28.6371964
+              ],
+              [
+                -106.0846255,
+                28.6371483
+              ],
+              [
+                -106.0846369,
+                28.6370922
+              ],
+              [
+                -106.0846552,
+                28.6370281
+              ],
+              [
+                -106.0846438,
+                28.6369659
+              ],
+              [
+                -106.0846095,
+                28.6369078
+              ],
+              [
+                -106.0845753,
+                28.6368657
+              ],
+              [
+                -106.0845204,
+                28.6368256
+              ],
+              [
+                -106.0844862,
+                28.6368076
+              ],
+              [
+                -106.0844474,
+                28.6366593
+              ],
+              [
+                -106.084404,
+                28.636545
+              ],
+              [
+                -106.0843332,
+                28.6364187
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-palacio-de-gobierno": {
+      "id": "chihuahua-palacio-de-gobierno",
+      "name": "Palacio de Gobierno",
+      "city": "chihuahua-city",
+      "slug": "palacio-de-gobierno",
+      "longitude": -106.073367675,
+      "latitude": 28.6390766,
+      "rotation": 43.6134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/palacio-de-gobierno.glb",
+      "modelVersion": "54c71c15d327d93f",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139843656",
+          "name": "Palacio de Gobierno"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0737957,
+                28.6391081
+              ],
+              [
+                -106.0733147,
+                28.6386936
+              ],
+              [
+                -106.072939,
+                28.6390516
+              ],
+              [
+                -106.0734213,
+                28.6394531
+              ],
+              [
+                -106.0737957,
+                28.6391081
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-paraninfo-uach": {
+      "id": "chihuahua-paraninfo-uach",
+      "name": "Paraninfo UACH",
+      "city": "chihuahua-city",
+      "slug": "paraninfo-uach",
+      "longitude": -106.07228335,
+      "latitude": 28.63820635,
+      "rotation": 39.3,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/paraninfo-uach.glb",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/347307370",
+          "name": "Paraninfo UACH"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0726511,
+                28.6381404
+              ],
+              [
+                -106.0722952,
+                28.6378905
+              ],
+              [
+                -106.0719156,
+                28.6382584
+              ],
+              [
+                -106.0722794,
+                28.6385222
+              ],
+              [
+                -106.0726511,
+                28.6381404
+              ]
+            ]
+          ]
+        }
+      },
+      "modelVersion": "c024014f3dedda61"
+    },
+    "chihuahua-presidencia-municipal": {
+      "id": "chihuahua-presidencia-municipal",
+      "name": "Presidencia Municipal de Chihuahua",
+      "city": "chihuahua-city",
+      "slug": "presidencia-municipal",
+      "longitude": -106.0762689,
+      "latitude": 28.63686035,
+      "rotation": 44.7,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/presidencia-municipal.glb",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990440",
+          "name": "Presidencia Municipal de Chihuahua"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0762025,
+                28.6365742
+              ],
+              [
+                -106.0759471,
+                28.6368196
+              ],
+              [
+                -106.0763315,
+                28.6371537
+              ],
+              [
+                -106.0765867,
+                28.6369274
+              ],
+              [
+                -106.0765907,
+                28.6368882
+              ],
+              [
+                -106.0762431,
+                28.636567
+              ],
+              [
+                -106.0762025,
+                28.6365742
+              ]
+            ]
+          ]
+        }
+      },
+      "modelVersion": "5628fd036fad04fd"
+    },
+    "chihuahua-puerta-de-chihuahua": {
+      "id": "chihuahua-puerta-de-chihuahua",
+      "name": "Puerta de Chihuahua",
+      "city": "chihuahua-city",
+      "slug": "puerta-de-chihuahua",
+      "longitude": -106.0384,
+      "latitude": 28.5798,
+      "rotation": -32,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": false,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/puerta-de-chihuahua.glb",
+      "modelVersion": "f01461c966c7d608",
+      "attribution": null,
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "Odisea",
+          "name": "Puerta de Chihuahua",
+          "description": "Model envelope at atlas anchor"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.038544777,
+                28.579630518
+              ],
+              [
+                -106.038163068,
+                28.579839973
+              ],
+              [
+                -106.038255223,
+                28.579969482
+              ],
+              [
+                -106.038636932,
+                28.579760027
+              ],
+              [
+                -106.038544777,
+                28.579630518
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-quinta-gameros": {
+      "id": "chihuahua-quinta-gameros",
+      "name": "Quinta Gameros",
+      "city": "chihuahua-city",
+      "slug": "quinta-gameros",
+      "longitude": -106.0735612,
+      "latitude": 28.6322371,
+      "rotation": 22.11,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/quinta-gameros.glb",
+      "modelVersion": "f55c63a06ab5c41b",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139848969",
+          "name": "Quinta Gameros"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0737709,
+                28.6321954
+              ],
+              [
+                -106.073745,
+                28.6322508
+              ],
+              [
+                -106.0737,
+                28.6322346
+              ],
+              [
+                -106.0736536,
+                28.6323342
+              ],
+              [
+                -106.0737015,
+                28.6323515
+              ],
+              [
+                -106.0736807,
+                28.6323962
+              ],
+              [
+                -106.0733515,
+                28.632278
+              ],
+              [
+                -106.0733701,
+                28.6322381
+              ],
+              [
+                -106.0734207,
+                28.6322563
+              ],
+              [
+                -106.0734702,
+                28.63215
+              ],
+              [
+                -106.0734163,
+                28.6321307
+              ],
+              [
+                -106.0734409,
+                28.632078
+              ],
+              [
+                -106.0735029,
+                28.6321002
+              ],
+              [
+                -106.0735001,
+                28.6321064
+              ],
+              [
+                -106.0737045,
+                28.6321798
+              ],
+              [
+                -106.0737078,
+                28.6321727
+              ],
+              [
+                -106.0737709,
+                28.6321954
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-quinta-luz": {
+      "id": "chihuahua-quinta-luz",
+      "name": "Quinta Luz",
+      "city": "chihuahua-city",
+      "slug": "quinta-luz",
+      "longitude": -106.0685393,
+      "latitude": 28.6265765,
+      "rotation": 31.6,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/quinta-luz.glb",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139848011",
+          "name": "Quinta Luz"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0686961,
+                28.6268903
+              ],
+              [
+                -106.0687278,
+                28.6268452
+              ],
+              [
+                -106.068656,
+                28.6268064
+              ],
+              [
+                -106.0687397,
+                28.626687
+              ],
+              [
+                -106.0688185,
+                28.6267297
+              ],
+              [
+                -106.0689145,
+                28.6265929
+              ],
+              [
+                -106.068867,
+                28.6265673
+              ],
+              [
+                -106.0689156,
+                28.626498
+              ],
+              [
+                -106.0687233,
+                28.626394
+              ],
+              [
+                -106.0687014,
+                28.6264251
+              ],
+              [
+                -106.0684012,
+                28.6262627
+              ],
+              [
+                -106.068163,
+                28.6266021
+              ],
+              [
+                -106.0686961,
+                28.6268903
+              ]
+            ]
+          ]
+        }
+      },
+      "modelVersion": "3cee993cd211b0cd"
+    },
+    "chihuahua-santander-independencia": {
+      "id": "chihuahua-santander-independencia",
+      "name": "Santander Independencia",
+      "city": "chihuahua-city",
+      "slug": "santander-independencia",
+      "longitude": -106.0756473,
+      "latitude": 28.6362456,
+      "rotation": 127.45,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/santander-independencia.glb",
+      "modelVersion": "cead5d4092b87d14",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990473",
+          "name": "Santander Independencia"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0756532,
+                28.6361184
+              ],
+              [
+                -106.0755089,
+                28.6362838
+              ],
+              [
+                -106.0756414,
+                28.6363728
+              ],
+              [
+                -106.0757857,
+                28.6362075
+              ],
+              [
+                -106.0756532,
+                28.6361184
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-santuario-de-guadalupe": {
+      "id": "chihuahua-santuario-de-guadalupe",
+      "name": "Santuario de Nuestra Señora de Guadalupe",
+      "city": "chihuahua-city",
+      "slug": "santuario-de-guadalupe",
+      "longitude": -106.0879478,
+      "latitude": 28.62562105,
+      "rotation": -125.4,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/santuario-de-guadalupe.glb",
+      "modelVersion": "c6b31565b44076f5",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/1359295020",
+          "name": "Santuario de Nuestra Señora de Guadalupe"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0876987,
+                28.6257046
+              ],
+              [
+                -106.0877295,
+                28.6256844
+              ],
+              [
+                -106.0877459,
+                28.6257041
+              ],
+              [
+                -106.0878552,
+                28.6256338
+              ],
+              [
+                -106.0878515,
+                28.6256166
+              ],
+              [
+                -106.0878548,
+                28.6255977
+              ],
+              [
+                -106.0878644,
+                28.6255811
+              ],
+              [
+                -106.0878786,
+                28.6255676
+              ],
+              [
+                -106.0878924,
+                28.6255572
+              ],
+              [
+                -106.087909,
+                28.6255501
+              ],
+              [
+                -106.0879289,
+                28.6255391
+              ],
+              [
+                -106.0880304,
+                28.625477
+              ],
+              [
+                -106.0881136,
+                28.6254238
+              ],
+              [
+                -106.0881969,
+                28.6255416
+              ],
+              [
+                -106.0880166,
+                28.625649
+              ],
+              [
+                -106.0880191,
+                28.6256686
+              ],
+              [
+                -106.0880163,
+                28.6256872
+              ],
+              [
+                -106.0880033,
+                28.6257043
+              ],
+              [
+                -106.0879866,
+                28.6257179
+              ],
+              [
+                -106.087968,
+                28.6257233
+              ],
+              [
+                -106.0879478,
+                28.6257227
+              ],
+              [
+                -106.08793,
+                28.6257168
+              ],
+              [
+                -106.0879163,
+                28.6257087
+              ],
+              [
+                -106.0878079,
+                28.6257786
+              ],
+              [
+                -106.0878238,
+                28.6257977
+              ],
+              [
+                -106.0877924,
+                28.6258183
+              ],
+              [
+                -106.0876987,
+                28.6257046
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-scotiabank-independencia": {
+      "id": "chihuahua-scotiabank-independencia",
+      "name": "Scotiabank Independencia",
+      "city": "chihuahua-city",
+      "slug": "scotiabank-independencia",
+      "longitude": -106.076161,
+      "latitude": 28.6361716,
+      "rotation": 134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/scotiabank-independencia.glb",
+      "modelVersion": "58dfcd30a4ea4d7a",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990474",
+          "name": "Scotiabank Independencia"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0762353,
+                28.6363379
+              ],
+              [
+                -106.0763541,
+                28.636233
+              ],
+              [
+                -106.0762861,
+                28.6361734
+              ],
+              [
+                -106.0761476,
+                28.6360571
+              ],
+              [
+                -106.0760869,
+                28.6360053
+              ],
+              [
+                -106.0759679,
+                28.6361154
+              ],
+              [
+                -106.0762353,
+                28.6363379
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-teatro-de-los-heroes": {
+      "id": "chihuahua-teatro-de-los-heroes",
+      "name": "Teatro de los Héroes",
+      "city": "chihuahua-city",
+      "slug": "teatro-de-los-heroes",
+      "longitude": -106.0847323,
+      "latitude": 28.65318335,
+      "rotation": -45,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/teatro-de-los-heroes.glb",
+      "modelVersion": "338c0e2408279469",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/306773943",
+          "name": "Teatro de los Héroes"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0849523,
+                28.6534318
+              ],
+              [
+                -106.0849735,
+                28.6534504
+              ],
+              [
+                -106.0848932,
+                28.6535211
+              ],
+              [
+                -106.0847806,
+                28.6535164
+              ],
+              [
+                -106.0847142,
+                28.6534575
+              ],
+              [
+                -106.0847439,
+                28.6534317
+              ],
+              [
+                -106.0846246,
+                28.6533258
+              ],
+              [
+                -106.0846545,
+                28.6532999
+              ],
+              [
+                -106.0844882,
+                28.653241
+              ],
+              [
+                -106.0844855,
+                28.6532646
+              ],
+              [
+                -106.0844372,
+                28.6532858
+              ],
+              [
+                -106.0844265,
+                28.6532387
+              ],
+              [
+                -106.0844506,
+                28.6532246
+              ],
+              [
+                -106.0844319,
+                28.6531775
+              ],
+              [
+                -106.0844024,
+                28.6531539
+              ],
+              [
+                -106.0844211,
+                28.6531257
+              ],
+              [
+                -106.0844161,
+                28.653086
+              ],
+              [
+                -106.0843517,
+                28.6530923
+              ],
+              [
+                -106.084338,
+                28.6529845
+              ],
+              [
+                -106.0844855,
+                28.6528456
+              ],
+              [
+                -106.0845338,
+                28.6528527
+              ],
+              [
+                -106.0845445,
+                28.6528833
+              ],
+              [
+                -106.0846384,
+                28.6529186
+              ],
+              [
+                -106.0846786,
+                28.6529044
+              ],
+              [
+                -106.0847243,
+                28.6529173
+              ],
+              [
+                -106.0847135,
+                28.6529468
+              ],
+              [
+                -106.0847618,
+                28.6529468
+              ],
+              [
+                -106.0847913,
+                28.6529186
+              ],
+              [
+                -106.0848503,
+                28.6529327
+              ],
+              [
+                -106.084802,
+                28.6529845
+              ],
+              [
+                -106.0848181,
+                28.653041
+              ],
+              [
+                -106.0849167,
+                28.6529765
+              ],
+              [
+                -106.0849415,
+                28.6530057
+              ],
+              [
+                -106.0851105,
+                28.65313
+              ],
+              [
+                -106.0850641,
+                28.6531784
+              ],
+              [
+                -106.0851266,
+                28.6532246
+              ],
+              [
+                -106.0851078,
+                28.6533328
+              ],
+              [
+                -106.0850489,
+                28.6533847
+              ],
+              [
+                -106.0850272,
+                28.6533658
+              ],
+              [
+                -106.0849523,
+                28.6534318
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-templo-de-san-francisco": {
+      "id": "chihuahua-templo-de-san-francisco",
+      "name": "Templo de San Francisco",
+      "city": "chihuahua-city",
+      "slug": "templo-de-san-francisco",
+      "longitude": -106.0718326,
+      "latitude": 28.640681,
+      "rotation": 29.74,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/templo-de-san-francisco.glb",
+      "modelVersion": "8c26f4c9bcb17a03",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/139844104",
+          "name": "Templo de San Francisco"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0721094,
+                28.640706
+              ],
+              [
+                -106.0716905,
+                28.6404945
+              ],
+              [
+                -106.0715557,
+                28.6407001
+              ],
+              [
+                -106.0718611,
+                28.6408542
+              ],
+              [
+                -106.07189,
+                28.6408101
+              ],
+              [
+                -106.0720036,
+                28.6408674
+              ],
+              [
+                -106.0721094,
+                28.640706
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-templo-de-santa-rita": {
+      "id": "chihuahua-templo-de-santa-rita",
+      "name": "Templo de Santa Rita de Casia",
+      "city": "chihuahua-city",
+      "slug": "templo-de-santa-rita",
+      "longitude": -106.075026,
+      "latitude": 28.627458,
+      "rotation": -95,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/templo-de-santa-rita.glb",
+      "modelVersion": "814ffc4da8b255c5",
+      "attribution": null,
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "Odisea",
+          "name": "Templo de Santa Rita de Casia",
+          "description": "Estimated roof envelope on Primero de Mayo, no OSM building way"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.074901006,
+                28.627409887
+              ],
+              [
+                -106.074912423,
+                28.627524434
+              ],
+              [
+                -106.075150994,
+                28.627506113
+              ],
+              [
+                -106.075139577,
+                28.627391566
+              ],
+              [
+                -106.074901006,
+                28.627409887
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-tesoreria-municipal": {
+      "id": "chihuahua-tesoreria-municipal",
+      "name": "Tesorería Municipal y Regidores",
+      "city": "chihuahua-city",
+      "slug": "tesoreria-municipal",
+      "longitude": -106.07632185,
+      "latitude": 28.63609785,
+      "rotation": 134,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/tesoreria-municipal.glb",
+      "modelVersion": "43418da4781211a8",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700990475",
+          "name": "Tesorería Municipal y Regidores"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.0763541,
+                28.636233
+              ],
+              [
+                -106.0764961,
+                28.6361082
+              ],
+              [
+                -106.0764282,
+                28.6360487
+              ],
+              [
+                -106.0763903,
+                28.6360825
+              ],
+              [
+                -106.0762498,
+                28.6359627
+              ],
+              [
+                -106.0761985,
+                28.6360088
+              ],
+              [
+                -106.0761476,
+                28.6360571
+              ],
+              [
+                -106.0762861,
+                28.6361734
+              ],
+              [
+                -106.0763541,
+                28.636233
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-torre-cenit": {
+      "id": "chihuahua-torre-cenit",
+      "name": "Torre Cenit",
+      "city": "chihuahua-city",
+      "slug": "torre-cenit",
+      "longitude": -106.13726735,
+      "latitude": 28.6690778,
+      "rotation": -51.16,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/torre-cenit.glb",
+      "modelVersion": "881bac886d79a677",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/699080978",
+          "name": "Torre Cenit"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.1375393,
+                28.6689345
+              ],
+              [
+                -106.1371669,
+                28.6693403
+              ],
+              [
+                -106.1369954,
+                28.6692192
+              ],
+              [
+                -106.137054,
+                28.6691554
+              ],
+              [
+                -106.1370157,
+                28.6691283
+              ],
+              [
+                -106.1372317,
+                28.668893
+              ],
+              [
+                -106.1372727,
+                28.668922
+              ],
+              [
+                -106.1373706,
+                28.6688153
+              ],
+              [
+                -106.1375393,
+                28.6689345
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "chihuahua-torre-legislativa": {
+      "id": "chihuahua-torre-legislativa",
+      "name": "Torre Legislativa",
+      "city": "chihuahua-city",
+      "slug": "torre-legislativa",
+      "longitude": -106.0771942,
+      "latitude": 28.6367763,
+      "rotation": -41.475,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "minZoom": 14.5,
+      "terrainOffset": 0,
+      "clipBasemap": true,
+      "compress": true,
+      "modelPath": "/map-models/chihuahua/torre-legislativa.glb",
+      "modelVersion": "1d882d07f859d0ba",
+      "attribution": "© OpenStreetMap contributors",
+      "footprint": {
+        "type": "Feature",
+        "properties": {
+          "source": "OpenStreetMap",
+          "osm_id": "way/700993018",
+          "name": "Torre Legislativa"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -106.077193,
+                28.6365736
+              ],
+              [
+                -106.0769651,
+                28.6367504
+              ],
+              [
+                -106.0771954,
+                28.636979
+              ],
+              [
+                -106.0774233,
+                28.6368022
+              ],
+              [
+                -106.077193,
+                28.6365736
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

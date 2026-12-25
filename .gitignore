@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pmtiles
+*.raw.*
+.DS_Store
+/tmp/
+*.webp
+*.mp4
+*.webm

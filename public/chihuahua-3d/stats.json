@@ -1,0 +1,19 @@
+{
+  "total_raw": 422794,
+  "excluded_hero": 61,
+  "excluded_water": 39,
+  "clipped_water": 0,
+  "exported": 422692,
+  "measured": 13,
+  "floors": 62,
+  "estimated": 422617,
+  "height_median_m": 3.8,
+  "height_max_m": 130.0,
+  "pmtiles_mb": 16.06,
+  "bbox": [
+    -106.22,
+    28.54,
+    -105.94,
+    28.79
+  ]
+}
