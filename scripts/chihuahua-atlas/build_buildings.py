@@ -122,6 +122,19 @@ def main() -> None:
     subtypes = table["subtype"].to_pylist()
     bclasses = table["class"].to_pylist()
 
+    heights_parquet = SCRATCH_DIR / "building_heights.parquet"
+    resolved_heights: dict[str, tuple[float, str]] = {}
+    if heights_parquet.exists():
+        ht = pq.read_table(heights_parquet, columns=["id", "measured_h", "height_source"])
+        for bid, mh, src in zip(
+            ht["id"].to_pylist(),
+            ht["measured_h"].to_pylist(),
+            ht["height_source"].to_pylist(),
+        ):
+            if bid is not None and mh is not None and src is not None:
+                resolved_heights[str(bid)] = (round(float(mh), 1), str(src))
+        print(f"Loaded {len(resolved_heights):,} resolved building heights from {heights_parquet.name}")
+
     exclusions = load_hero_exclusion_polygons()
     excl_tree = STRtree(exclusions)
     water_items = load_rendered_water_polygons()
@@ -137,7 +150,18 @@ def main() -> None:
     edi13_path = SCRATCH_DIR / "edi13.geojsonl"
 
     cw, cs, ce, cn = CENTRO_BBOX
-    counts = {"total_raw": n_total, "excluded_hero": 0, "excluded_water": 0, "clipped_water": 0, "exported": 0, "measured": 0, "floors": 0, "estimated": 0}
+    counts = {
+        "total_raw": n_total,
+        "excluded_hero": 0,
+        "excluded_water": 0,
+        "clipped_water": 0,
+        "exported": 0,
+        "measured_osm": 0,
+        "floors": 0,
+        "measured_inegi": 0,
+        "measured_google": 0,
+        "estimated": 0,
+    }
     h_list = []
 
     with edi14_path.open("w", encoding="utf-8") as f14, edi13_path.open("w", encoding="utf-8") as f13:
@@ -185,8 +209,28 @@ def main() -> None:
             seed_bytes = hashlib.blake2b(str(ids[i] or i).encode("utf-8"), digest_size=2).digest()
             seed_val = seed_bytes[0]
 
-            h, prov = estimate_height(heights[i], floors[i], area_m2, subtypes[i], bclasses[i], in_centro, seed_val)
-            counts[prov] += 1
+            bid = str(ids[i] or "")
+            resolved = resolved_heights.get(bid)
+            if resolved is not None:
+                h, prov = resolved
+                if prov == "measured":
+                    counts["measured_osm"] += 1
+                elif prov == "floors":
+                    counts["floors"] += 1
+                elif prov == "inegi":
+                    counts["measured_inegi"] += 1
+                elif prov == "google":
+                    counts["measured_google"] += 1
+                else:
+                    counts["estimated"] += 1
+            else:
+                h, prov = estimate_height(heights[i], floors[i], area_m2, subtypes[i], bclasses[i], in_centro, seed_val)
+                if prov == "measured":
+                    counts["measured_osm"] += 1
+                elif prov == "floors":
+                    counts["floors"] += 1
+                else:
+                    counts["estimated"] += 1
             counts["exported"] += 1
             h_list.append(h)
 
@@ -232,7 +276,7 @@ def main() -> None:
             "-n",
             "Edificios de Chihuahua",
             "-A",
-            "Overture Maps (CDLA-Permissive-2.0) · OpenStreetMap (ODbL) · Microsoft Building Footprints",
+            "Overture Maps (CDLA-Permissive-2.0) · INEGI MDE · Google Open Buildings 2.5D · OpenStreetMap (ODbL) · Microsoft",
             "-o",
             str(out_pm),
             str(e14),
@@ -241,8 +285,17 @@ def main() -> None:
         check=True,
     )
 
+    measured_total = (
+        counts["measured_osm"]
+        + counts["floors"]
+        + counts["measured_inegi"]
+        + counts["measured_google"]
+    )
     stats = {
         **counts,
+        "measured_total": measured_total,
+        "measured_pct": round(100.0 * measured_total / max(1, counts["exported"]), 1),
+        "measured": measured_total,
         "height_median_m": round(float(np.median(h_list)), 1) if h_list else 0.0,
         "height_max_m": round(float(max(h_list)), 1) if h_list else 0.0,
         "pmtiles_mb": round(out_pm.stat().st_size / 1e6, 2),

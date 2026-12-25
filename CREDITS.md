@@ -5,6 +5,8 @@ Visor en vivo: https://odisea.ai/chihuahua
 ## Fuentes de datos abiertos
 
 - **[Overture Maps](https://overturemaps.org)** (CDLA-Permissive-2.0): huellas de edificios, alturas base, red vial, cuerpos de agua (Río Chuvíscar, Presa El Rejón, Presa Chihuahua) y parques urbanos del valle de Chihuahua (`422,692` edificios exportados).
+- **[INEGI — Modelos Digitales de Elevación (MDE 1.5 m y 5 m, Superficie y Terreno)](https://www.inegi.org.mx/temas/relieve/continental/)** (Libre uso INEGI): modelos digitales de superficie y terreno obtenidos mediante fotogrametría estereoscópica satelital de alta resolución, usados para el relieve bare-earth (`Terreno`) del valle y para extraer `274,556` alturas medidas de edificaciones (`Superficie − Terreno`).
+- **[Google Open Buildings 2.5D Temporal (2023)](https://sites.research.google/gr/open-buildings/temporal/)** (CC BY 4.0 / ODbL 1.0): alturas temporales de edificaciones (`72,086` edificios adicionales y desambiguación de copas de árboles en zonas residenciales; total combinado con INEGI y OSM: `346,713` / `82.0%` de alturas medidas).
 - **[OpenStreetMap](https://www.openstreetmap.org/copyright)** (ODbL): traza urbana, calles, puentes, túneles, ferrocarril Chepe, etiquetas y polígonos de apoyo.
 - **[Mapzen Terrain Tiles / Copernicus DEM](https://github.com/tilezen/joerd)** (CC0 / Copernicus): modelo digital de elevación (Terrarium DEM) para el relieve del Cerro Grande, Cerro del Coronel, Presa El Rejón y la Sierra Nombre de Dios.
 - **[Microsoft Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints)** (ODbL): huellas auxiliares empleadas en la reconstrucción de Plaza de Armas y el corredor de Calle Libertad.
