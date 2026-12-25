@@ -28,18 +28,30 @@ SOFTWARE.
 
 2. Original 3D Landmark Models (`public/map-models/chihuahua/*.glb`, `public/map-models/chihuahua/plaza/*.glb`)
 ----------------------------------------------------------------------------------------------------------------
-Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Original landmark and plaza models authored by David (Odisea) (@david_at_odisea)
+and included in this repository are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-You are free to share and adapt these models for any purpose, provided appropriate
-credit is given to David (Odisea) (@david_at_odisea) and links to the license are
-preserved.
+You are free to share and adapt these original models for any purpose, provided
+appropriate credit is given to David (Odisea) (@david_at_odisea) and links to the
+license are preserved.
+
+Note: The 3D photogrammetry scans of the Catedral Metropolitana de Chihuahua shown
+in the live viewer are NOT authored by Odisea or David; they are third-party works
+excluded from this repository and separately credited below.
 
 
 3. Third-Party Open Data and Photogrammetry
 -------------------------------------------
 Generated vector/terrain data and third-party architectural scans retain their
-respective upstream licenses listed in `CREDITS.md` (including Overture Maps
-CDLA-Permissive-2.0, OpenStreetMap ODbL, Microsoft Building Footprints ODbL,
-Copernicus DEM, Misiones Coloniales de Chihuahua CC0 1.0, and
-paulinavianeycarrascoval CC BY 4.0).
+respective upstream licenses listed in `CREDITS.md`:
+- Overture Maps (CDLA-Permissive-2.0)
+- OpenStreetMap (ODbL)
+- Microsoft Building Footprints (ODbL)
+- Mapzen / Copernicus DEM (CC0 / Copernicus)
+- Catedral Metropolitana de Chihuahua photogrammetry scan by Misiones Coloniales de
+  Chihuahua (CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/)
+- Catedral de Chihuahua high-resolution photogrammetry scan by
+  paulinavianeycarrascoval (CC BY 4.0: https://creativecommons.org/licenses/by/4.0/,
+  adapted by cropping, aligning, and compressing for web delivery)

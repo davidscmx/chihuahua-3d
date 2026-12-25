@@ -19,7 +19,14 @@ Para mantener limpio y ligero el repositorio público, aquí se publican los scr
 | `public/map-models/chihuahua/` | 33 modelos `.glb` comprimidos (Palacio de Gobierno, Quinta Gameros, Casa Chihuahua, Quinta Luz, Ángel de la Libertad, Presidencia Municipal, Puerta de Chihuahua, Santuario de Guadalupe, Torre Cenit, etc.) + 36 modelos de Plaza de Armas (`plaza/*.glb`) + `footprint.json` y `catedral.json`. |
 | `public/chihuahua-3d/stats.json` | Cifras exactas de generación de teselas del valle completo (`[-106.22, 28.54, -105.94, 28.79]`). |
 
-> Las teselas binarias `.pmtiles` y los escaneos fotogramétricos pesados de la Catedral Metropolitana se sirven directamente desde https://odisea.ai/chihuahua (ver `CREDITS.md` para los enlaces originales CC0 / CC BY 4.0 en Sketchfab).
+> Las teselas binarias `.pmtiles` y los escaneos fotogramétricos pesados de la Catedral Metropolitana se sirven directamente desde https://odisea.ai/chihuahua (ver créditos abajo y en [`CREDITS.md`](CREDITS.md)).
+
+## Crédito especial: escaneo 3D de la Catedral Metropolitana
+
+Los modelos 3D fotogramétricos de la **Catedral Metropolitana de Chihuahua** mostrados en el visor vivo **no son autoría de Odisea / David**, sino escaneos de terceros integrados con profundo respeto a sus autores originales:
+
+- **Misiones Coloniales de Chihuahua** — [Catedral Metropolitana de Chihuahua](https://sketchfab.com/3d-models/catedral-metropolitana-de-chihuahua-e5e99c5296d1465299b35c47286feda8) (licencia **[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)**)
+- **[paulinavianeycarrascoval](https://sketchfab.com/paulinavianeycarrascoval)** — [Catedral de Chihuahua](https://sketchfab.com/3d-models/catedral-de-chihuahua-71fa7c1866df4430990f53269a7d2ab1) (licencia **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**, adaptado: recortado, alineado y comprimido para carga web)
 
 ## Vistas destacadas
 
@@ -52,10 +59,11 @@ python3 scripts/chihuahua-atlas/build_plaza_ground.py
 
 ## English Summary
 
-**Chihuahua · Atlas 3D** is an interactive WebGL city atlas of the entire Chihuahua valley (`https://odisea.ai/chihuahua`) featuring 422,692 buildings, Copernicus/Mapzen mountain relief, hourly solar lighting, 35 hero 3D landmarks (plus 36 Plaza de Armas corridor buildings), and 5 free Spanish audio tours including a 3D architectural glossary tour of the Cathedral. Pipeline scripts (`scripts/chihuahua-atlas/`) are MIT-licensed and custom 3D `.glb` landmarks (`public/map-models/chihuahua/`) are CC BY 4.0.
+**Chihuahua · Atlas 3D** is an interactive WebGL city atlas of the entire Chihuahua valley (`https://odisea.ai/chihuahua`) featuring 422,692 buildings, Copernicus/Mapzen mountain relief, hourly solar lighting, 35 hero 3D landmarks (plus 36 Plaza de Armas corridor buildings), and 5 free Spanish audio tours including a 3D architectural glossary tour of the Cathedral. Pipeline scripts (`scripts/chihuahua-atlas/`) are MIT-licensed and original 3D `.glb` landmarks authored for this project (`public/map-models/chihuahua/`) are CC BY 4.0. The 3D photogrammetry scans of the Catedral Metropolitana de Chihuahua are third-party works (not authored by Odisea/David), credited to Misiones Coloniales de Chihuahua (CC0 1.0) and paulinavianeycarrascoval (CC BY 4.0, adapted for web delivery).
 
 ## Licencias
 
 - Scripts (`scripts/`): **MIT**
-- Modelos 3D propios (`public/map-models/chihuahua/`): **CC BY 4.0**
-- Datos base y escaneos fotogramétricos externos: ver detalle completo en [`CREDITS.md`](CREDITS.md).
+- Modelos 3D propios (`public/map-models/chihuahua/`): **CC BY 4.0** (David / Odisea)
+- Escaneos 3D de la Catedral Metropolitana (terceros): **CC0 1.0** ([Misiones Coloniales de Chihuahua](https://sketchfab.com/3d-models/catedral-metropolitana-de-chihuahua-e5e99c5296d1465299b35c47286feda8)) y **CC BY 4.0** ([paulinavianeycarrascoval](https://sketchfab.com/3d-models/catedral-de-chihuahua-71fa7c1866df4430990f53269a7d2ab1), adaptado)
+- Datos base y créditos completos: ver [`CREDITS.md`](CREDITS.md).
