@@ -3,6 +3,7 @@
 Atlas 3D interactivo de la ciudad de Chihuahua y su valle completo en el navegador: **422,692 edificios texturizados**, relieve real del **Cerro Grande**, **Cerro del Coronel** y **Sierra Nombre de Dios**, luz solar por hora, buscador de monumentos, **35 edificios y esculturas históricas en 3D** (+ 36 modelos detallados de Plaza de Armas y Calle Libertad) y **5 recorridos gratuitos con audioguía** y glosario arquitectónico 3D de la Catedral.
 
 - **Visor en vivo:** https://odisea.ai/chihuahua
+- **Video destacado (360° y glosario 3D de la Catedral):** [Ver / descargar versión web 720p (6.8 MB)](https://github.com/davidscmx/chihuahua-3d/releases/download/v1.0.0/chihuahua-3d-highlights-web.mp4) · [Master 1080p (63 MB)](https://github.com/davidscmx/chihuahua-3d/releases/download/v1.0.0/chihuahua-3d-highlights-1080p.mp4) ([Release v1.0.0](https://github.com/davidscmx/chihuahua-3d/releases/tag/v1.0.0))
 - **Parte del atlas nacional abierto:** [CoyStan/mexico-3d](https://github.com/CoyStan/mexico-3d)
 - **Autor:** David (Odisea) — [@david_at_odisea](https://x.com/david_at_odisea)
 
